@@ -8,6 +8,9 @@ author_profile: true
 
 2026
 ======
+* **[2026-12]**: Hosted a [presentation of a PhD candidate from the University of Hong Kong](https://mp.weixin.qq.com/s/dbMAyj_YQqeroXNV7MohCA) in the City+ Research Network for Interdisciplinary Urban Studies.
+<div style="margin-top: 0.2em;"></div>
+
 * **[2026-11]**: Presented my paper at the [American Real Estate Society 2026 Fall Research and Leadership Symposium](https://www.ares.org/general/custom.asp?page=fall-research-symposium) at Harvard University.
 <div style="margin-top: 0.2em;"></div>
 
